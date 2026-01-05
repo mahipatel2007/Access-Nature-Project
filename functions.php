@@ -87,9 +87,9 @@ add_action('init', 'my_theme_menus');
 add_theme_support('post-thumbnails');
 
 
-// add_action('acf/init', function() {
-//     require get_template_directory() . '/blocks/blocks-list.php';
-// });
+add_action('acf/init', function() {
+    require get_template_directory() . '/blocks/blocks-list.php';
+});
 
 add_action('init', function () {
     register_block_type( get_template_directory() . '/blocks/an-hero-block' );
