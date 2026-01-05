@@ -1,0 +1,15 @@
+{
+  "name": "acf/an-image-text",
+  "title": "Image & Text Section",
+  "description": "A simple block that shows an image next to some text to share a message or highlight something.",
+  "style": [],
+  "category": "design",
+  "icon": "format-image",
+  "keywords": ["an-image","text"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "align": "full",
+  "jsx": true
+}

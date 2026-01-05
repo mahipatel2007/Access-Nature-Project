@@ -1,0 +1,15 @@
+{
+  "name": "acf/an-hero",
+  "title": "Hero Section",
+  "description": "Hero block use for homepage",
+  "style": [],
+  "category": "design",
+  "icon": "columns",
+  "keywords": ["an-hero","hero"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "align": "full",
+  "jsx": true
+}

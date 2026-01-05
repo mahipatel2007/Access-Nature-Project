@@ -1,0 +1,15 @@
+{
+  "name": "acf/an-fap",
+  "title": "Featured Accessible Places",
+  "description": "Displays a curated list of accessible places, pulled from custom fields for easy management and showcasing.",
+  "style": [],
+  "category": "design",
+  "icon": "format-image",
+  "keywords": ["an-fap","featured","accessible","places"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "align": "full",
+  "jsx": true
+}

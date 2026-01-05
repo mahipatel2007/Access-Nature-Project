@@ -1,0 +1,49 @@
+body.wp-admin {
+  all: unset;
+  font-family: "Open Sans", sans-serif;
+  font-size: unset;
+  line-height: 1.5;
+  color: #23282d; /* Dark grey used in WordPress admin */
+  background-color: #f1f1f1;
+  margin: 0;
+  padding: 0;
+}
+/* Links */
+/* Exclude links inside <section> tags */
+#wpbody section a {
+  color: inherit; /* Keep the default color */
+  text-decoration: inherit; /* Keep the default text-decoration */
+}
+#wpbody label, #wpbody .label , #wpbody h2{
+  font-size: unset !important;
+  line-height: unset !important;
+  font-family: "Open Sans", sans-serif !important;
+}
+
+/* #wpbody a:not(.btn, .icon-link){
+  text-decoration: unset !important;
+  color: unset !important;
+  font-weight: unset !important;
+} */
+body.wp-customizer {
+  font-family: var(--bs-body-font-family) !important;
+  font-size: var(--bs-body-font-size) !important;
+  font-weight: var(--bs-body-font-weight) !important;
+  line-height: var(--bs-body-line-height) !important;
+  color: var(--bs-body-color) !important;
+      text-align: var(--bs-body-text-align) !important;
+}
+.wp-customizer #save{
+    font-weight: unset !important;
+    height: unset !important;
+}
+.wp-customizer h1,
+.wp-customizer h2,
+.wp-customizer h3,
+.wp-customizer h4,
+.wp-customizer h5,
+.wp-customizer h6,
+.wp-customizer p{
+  font-family: var(--bs-body-font-family);
+  line-height: unset !important;
+}
